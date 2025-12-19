@@ -1,3 +1,5 @@
+![](https://boba.hackclub.com/images/logo.svg)
+
 # Boba Drops x LBS Gothenburg Hack Club
 
 > [!IMPORTANT]
